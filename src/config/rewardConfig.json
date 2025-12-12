@@ -1,0 +1,7 @@
+{
+    "threshold": 55,
+    "reward": {
+      "variantId": "51539648839955"
+    },
+    "excludedVariantIds": ["49736091468051"]
+}
